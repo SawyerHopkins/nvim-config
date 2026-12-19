@@ -14,7 +14,7 @@ local lazygit = Terminal:new({
 
     -- Pass through esc to lazygit. Exit lazygit with q.
     vim.api.nvim_buf_set_keymap(term.bufnr, "t", "<esc>", "<esc>", {noremap = true, silent = true})
-    vim.api.nvim_buf_set_keymap(term.bufnr, "n", "q", "<cmd>close<cr>", {noremap = true, silent = true})
+    vim.api.nvim_buf_set_keymap(term.bufnr, "n", "<C-q>", "<cmd>close<cr>", {noremap = true, silent = true})
   end,
   -- function to run on closing the terminal
   on_close = function()
