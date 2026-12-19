@@ -30,6 +30,7 @@ require('which-key').add({
   { "<leader>s", group = "Search" },
   { "<leader>sl", group = "Search LSP" },
   { "<leader>t", group = "Tab" },
+  { "<leader>j", group = "Test" },
   { "<leader>w", group = "Window" },
   { "s", group = "Surround", mode = { "n", "x" } },
 })
